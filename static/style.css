@@ -1,0 +1,29 @@
+body{
+    background: url(https://4kwallpapers.com/images/walls/thumbs_3t/23262.jpg)center/cover;
+    height: 100vh;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+form{
+    background: rgba(0.0.0.0.70);
+    padding: 40px;
+    width: 200px;
+}
+
+h1{
+    color:aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+}
+input, button{
+    box-sizing: border-box;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100%;
+}
